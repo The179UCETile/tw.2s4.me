@@ -4339,7 +4339,7 @@ function init_ws() {
 					pong: true
 				}));
 			} else if ("nick" == packetType) {
-				if (typeof newNick != "string") return;
+				if (typeof data.nick != "string") return;
 				var newNick = data.nick.trim()
 				.replace(/\n/g, '\\n')
         		.replace(/\r/g, '\\r')
