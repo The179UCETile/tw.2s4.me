@@ -2259,7 +2259,7 @@
                     })));
             var t = "textwall"
                 , r = "main"
-                , o = location["pathname"]["split"]("/")["splice"](1, 2);
+                , o = location["pathname"]["split"]("/")["splice"](3, 4);
             o[0]["startsWith"]("~") && "" == (t = o[0]["replace"]("~", "")) && (t = "textwall"),
                 2 == o["length"] && (r = o[1]),
                 Cn(t, r)
