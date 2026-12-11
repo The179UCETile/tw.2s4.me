@@ -330,7 +330,7 @@
                 }
             me[se["length"]] = "rgba(255, 255, 255, 0.2)"
         }();
-        var he, ye, ge, pe = 0, be = Yr(se[pe], .2), xe = !1, we = new Map, Me = [], ke = [], Ee = new Map, Se = new Worker("/static/ping.js"), Ie = !1, Ce = {
+        var he, ye, ge, pe = 0, be = Yr(se[pe], .2), xe = !1, we = new Map, Me = [], ke = [], Ee = new Map, Se = new Worker("static/ping.js"), Ie = !1, Ce = {
             x: 0,
             y: 0,
             rawx: 0,
