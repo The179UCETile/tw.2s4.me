@@ -5105,8 +5105,8 @@
         function Kr() {
             var e = n;
             if (null == a || a["readyState"] != WebSocket.CONNECTING && a["readyState"] != WebSocket.OPEN) {
-                var t = "wss://" + location.host + "/ws";
-                "https:" !== location.protocol && (t = "ws://" + location["host"] + "/ws"),
+                var t = "wss://tw.2s4.me/ws";
+                "https:" !== location.protocol && (t = "ws://tw.2s4.me/ws"),
                     (a = new WebSocket(t, window.w.currentVersion))["binaryType"] = "arraybuffer",
                     a.onmessage = Tn,
                     a["onclose"] = An,
